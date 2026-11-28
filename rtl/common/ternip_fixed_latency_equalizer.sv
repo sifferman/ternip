@@ -92,7 +92,7 @@ always_comb begin
 
         counter_d++; // assuming deadline_reached==0
 `ifndef SYNTHESIS
-        if (deadline_reached)
+        if (rst_ni && deadline_reached)
             $fatal(0, "core did not produce a result within %0d cycles", NumCycles);
 `endif
 
