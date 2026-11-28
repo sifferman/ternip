@@ -81,7 +81,7 @@ enum logic [2:0] {
     SENDING_FINAL_TO_ACCUMULATOR,
     WAITING_FOR_ACCUMULATOR,
     SENDING_TO_DIVIDER
-} state_d, state_q = WAITING_FOR_IN;
+} state_d, state_q;
 
 logic [$clog2(ternip_types#(Cfg)::NumChunksPerVector):0] vector_read_counter_d, vector_read_counter_q;
 logic [$clog2(ternip_types#(Cfg)::NumChunksPerVector):0] vector_processed_counter_d, vector_processed_counter_q;

@@ -91,7 +91,7 @@ enum logic [1:0] {
     WAITING_FOR_IN,
     WAITING_FOR_DDR_STREAM_READY,
     WORKING
-} state_d, state_q = WAITING_FOR_IN; // for assertions at time=0
+} state_d, state_q;
 
 logic [$clog2(Cfg.D):0] vector_counter_d, vector_counter_q;
 ternip_pkg::loadstore_op_e vector_operation_d, vector_operation_q;

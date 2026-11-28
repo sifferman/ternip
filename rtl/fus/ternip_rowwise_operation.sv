@@ -130,7 +130,7 @@ ternip_types#(Cfg)::vector_chunk_t multicycle_result_buffer_d, multicycle_result
 enum logic [2:0] {
     WAITING_FOR_IN,
     WORKING
-} state_d, state_q = WAITING_FOR_IN; // for assertions at time=0
+} state_d, state_q;
 
 always_comb begin
     in_ready_o = 0;

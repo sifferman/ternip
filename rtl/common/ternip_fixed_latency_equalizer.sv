@@ -57,7 +57,7 @@ enum logic [1:0] {
     WAITING_FOR_IN,
     WAITING_FOR_RESULT,
     HOLDING_RESULT
-} state_d, state_q = WAITING_FOR_IN; // for assertions at time=0
+} state_d, state_q;
 
 logic [CounterWidth-1:0] counter_d, counter_q;
 logic [DataWidth-1:0]    data_d, data_q;
